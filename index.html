@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revive Home | Microcimento</title>
+<meta name="description" content="Microcimento e revestimentos decorativos. Peça o seu orçamento.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--preto:#0A0A0A;--grafite:#161616;--linha:#2A2A2A;--lima:#C6FF00;--cinza:#B4B4B4;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{background:var(--preto);color:#fff;font-family:Inter,system-ui,sans-serif;min-height:100vh;display:flex;justify-content:center;padding:36px 18px}
+main{width:100%;max-width:460px;text-align:center}
+.logo{width:96px;height:96px;border-radius:50%;background:#000;border:3px solid var(--lima);display:grid;place-items:center;margin:0 auto 16px}
+.logo svg{height:56px}
+h1{font-family:Poppins,sans-serif;font-weight:800;font-size:26px;line-height:1.15}
+p.sub{color:var(--cinza);margin:8px 0 26px}
+a.b{display:block;text-decoration:none;font-family:Poppins,sans-serif;font-weight:700;font-size:17px;padding:17px 20px;border-radius:10px;margin-bottom:12px;background:var(--grafite);border:2px solid var(--linha);color:#fff}
+a.b:hover,a.b:focus-visible{border-color:var(--lima);outline:none}
+a.b.pri{background:var(--lima);color:var(--preto);border-color:var(--lima)}
+a.b small{display:block;font-family:Inter,sans-serif;font-weight:500;font-size:13px;opacity:.8;margin-top:3px}
+footer{margin-top:26px;color:var(--cinza);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+  <div class="logo"><svg viewBox="30 -18 161 230.4" aria-hidden="true"><path d="M177.00 60.78 L115.00 -4.04 L53.00 60.78 L53.00 115.92 L177.00 98.88 Z M141.00 75.22 L141.00 86.00 L89.00 86.00 L89.00 75.22 L115.00 48.04 Z M142.07 198.40 L169.93 175.60 L139.98 139.00 L168.00 139.00 L168.00 115.88 L44.00 132.93 L44.00 187.00 L80.00 187.00 L80.00 139.00 L93.47 139.00 Z" fill="#C6FF00" fill-rule="evenodd"/></svg></div>
+  <h1>Revive Home</h1>
+  <p class="sub">Microcimento &amp; revestimentos decorativos</p>
+  <a class="b pri" id="orc" href="#">Pedir orçamento<small>Envie fotos do espaço e respondemos</small></a>
+  <a class="b" href="https://instagram.com/revivehome_microcimento">Ver trabalhos no Instagram</a>
+  <footer>© Revive Home</footer>
+</main>
+<script>
+/* Para mudar o número de contacto, altere só esta linha (formato internacional, sem + nem espaços). */
+const WHATSAPP = "351924345654";
+document.getElementById("orc").href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent("Olá! Gostaria de um orçamento de microcimento.");
+</script>
+</body>
+</html>
